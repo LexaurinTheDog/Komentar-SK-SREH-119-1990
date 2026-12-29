@@ -40,7 +40,7 @@ Pri každom ustanovení je uvedené jeho doslovné znenie (vrátane poznámok po
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex; jeho text sa ručne nemení, a preto sú v ňom zachované aj zjavné nepresnosti zdroja (napr. spojka „alebo;“ v § 3 ods. 1 písm. c) či odkaz na „§ 22 ods. 1“ v § 22b ods. 1), na ktoré výklad upozorňuje. Výklad vznikol bez komerčných právnych databáz, výlučne zo samotného textu zákona. **Judikatúra nie je súčasťou tejto verzie komentára.**
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex; jeho text sa ručne nemení, a preto sú v ňom zachované aj zjavné nepresnosti zdroja (napr. spojka „alebo;“ v § 3 ods. 1 písm. c) či odkaz na „§ 22 ods. 1“ v § 22b ods. 1), na ktoré výklad upozorňuje. Výklad vznikol bez komerčných právnych databáz, výlučne zo samotného textu zákona. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).**
 
 ## Licencia a výhrada
 

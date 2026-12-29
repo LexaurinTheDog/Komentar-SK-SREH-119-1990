@@ -125,6 +125,13 @@ Pri aplikácii treba zohľadniť, že odkazy na zákon č. 100/1988 Zb. a na pra
 
 Príklad: Poškodený bol 48 mesiacov vo výkone trestu, z toho 30 mesiacov pracoval v bani v podmienkach zodpovedajúcich I. pracovnej kategórii. Ak si zvolí príplatok, patrí mu mesačne 30 × 0,70 + 18 × 0,50 = 30 eur, najviac však do hranice najvyššej výmery starobného dôchodku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9So/3/2019](https://obcan.justice.sk/content/public/item/dd0d1fe1-0697-478f-9f0b-daefdcb6214b) — 29. 1. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9So-3-2019.md)
+  > „Podľa názoru odvolacieho súdu sa krajský súd nedostatočne vysporiadal aj s námietkou navrhovateľa, že obdobie väzby v rokoch 1981-1982 mu malo byť zhodnotené ako doba zamestnania vzhľadom na to, že bol rozsudkom súdu spod obžaloby v plnom rozsahu oslobodený.“
+  >
+  > „Nemohol tak riadne posúdiť, či požiadavka navrhovateľa môže byť dôvodná nie iba podľa predpisov o sociálnom zabezpečení, ale aj iného právneho predpisu (§ 25 ods. 1 zákona č. 119/1990 Zb. o súdnej rehabilitácii).“
+
 ### § 26
 
 **Znenie predpisu:**
