@@ -8,4 +8,8 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 1 rozhodnutie, 
 |---|---|---|---|---|---|
 | NS SR | [9So/3/2019](NS-SR-9So-3-2019.md) | 29. 1. 2020 | uznesenie | § 25 | [NS-SR-9So-3-2019.md](NS-SR-9So-3-2019.md) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (38):** § 1, § 2, § 3, § 4, § 5, § 6, § 7, § 8, § 9, § 10, § 11, § 12, § 13, § 14, § 15, § 16, § 17, § 18, § 19, § 20, § 21, § 22, § 22a, § 22b, § 23, § 24, § 26, § 27, § 28, § 29, § 30, § 31, § 32, § 33, § 34, § 35, § 35a, § 36
+**Judikatúra priamo v texte komentára**
+
+[§ 23](../02-oddiel-6-8-odskodnenie-a-zaverecne.md#-23), [§ 33](../02-oddiel-6-8-odskodnenie-a-zaverecne.md#-33)
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (36):** § 1, § 2, § 3, § 4, § 5, § 6, § 7, § 8, § 9, § 10, § 11, § 12, § 13, § 14, § 15, § 16, § 17, § 18, § 19, § 20, § 21, § 22, § 22a, § 22b, § 24, § 26, § 27, § 28, § 29, § 30, § 31, § 32, § 34, § 35, § 35a, § 36
