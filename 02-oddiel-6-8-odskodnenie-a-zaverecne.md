@@ -53,6 +53,10 @@ Príklad: Rehabilitovaný bol 30 mesiacov vo väzbe a vo výkone trestu, z toho 
 
 Sumy v eurách zodpovedajú zneniu účinnému od 1. 7. 2013, ktoré je predmetom komentára.
 
+**Strata na zárobku v rozhodnutí súdu prvej inštancie.** Podľa opisu konania v uznesení Najvyššieho súdu vychádzal súd prvej inštancie zo 48 mesiacov výkonu trestu. Pri použití odseku 1 písm. a) priznal po 83 eur za mesiac, spolu 3 984 eur. Odvolací súd prisudzujúci výrok potvrdil. Najvyšší súd dovolanie odmietol z procesných dôvodov a výšku náhrady sám neurčoval.
+
+*NS SR, uznesenie zo dňa 21. 6. 2018, [2Cdo/101/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=136745), ECLI:SK:NSSR:2018:1112234420.1.*
+
 ### § 24
 
 **Znenie predpisu:**
@@ -257,6 +261,10 @@ Ustanovenie § 33 obsahuje viacero spoločných a doplňujúcich pravidiel.
 **Subsidiarita Trestného poriadku (ods. 4).** V konaní podľa druhého až piateho oddielu sa použijú ustanovenia Trestného poriadku, pokiaľ zákon nemá osobitnú úpravu. Konanie o odškodnení (šiesty oddiel) sa riadi § 24.
 
 Príklad: Osoba bola v roku 1950 bez súdneho rozhodnutia internovaná v súvislosti s podozrením z velezrady. Podľa § 33 ods. 2 sa jej rehabilitácia a odškodnenie posúdia obdobne podľa tohto zákona.
+
+**Rozhodnutie o účasti na rehabilitácii a premlčanie.** Odvolací súd pri nároku viazanom na rozhodnutie o účasti na súdnej rehabilitácii podľa odseku 2 vychádzal z jeho právoplatnosti 27. januára 2012. Dovolateľka nastolila otázku začiatku premlčania pri viacerých odškodňovacích tituloch k rovnakému nároku. Najvyšší súd ju vecne nevyriešil, pretože takto vymedzenú otázku súdy nižších stupňov neriešili (bod 22).
+
+*NS SR, uznesenie zo dňa 21. 6. 2018, [2Cdo/101/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=136745), ECLI:SK:NSSR:2018:1112234420.1.*
 
 ### § 34
 
